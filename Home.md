@@ -12,6 +12,6 @@ If you ask yourself "Why am I [insert chapter name]?", you'd get the answer in t
 
 ## Table of Contents
 1. [Printing Stuff](https://github.com/pranavthombare/cpp_basics/wiki/Chapter-1:-Printing-Stuff)
-2. Taking inputs from the user
+2. [Taking Inputs](https://github.com/pranavthombare/cpp_basics/wiki/Chapter-2:-Taking-Inputs)
 3. Using conditional statements
 4. Using loops for complex logic
