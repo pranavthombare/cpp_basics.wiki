@@ -1,5 +1,3 @@
-# Chapter 2: Taking inputs
-
 Normally I'd dive right into taking inputs in c++ but before we do that we will briefly cover the concepts of data types. 
 
 The reason why we need to learn the data types is because we want to tell the difference between the user giving a number as an input vs the user give a string as an input. 
