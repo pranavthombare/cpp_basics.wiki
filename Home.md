@@ -11,7 +11,7 @@ In this repository, I'll try to summarise all the basic things required to get s
 If you ask yourself "Why am I [insert chapter name]?", you'd get the answer in the chapter.
 
 ## Table of Contents
-1. Printing stuff
+1. [Printing Stuff](https://github.com/pranavthombare/cpp_basics/wiki/Chapter-1:-Printing-Stuff)
 2. Taking inputs from the user
 3. Using conditional statements
 4. Using loops for complex logic
