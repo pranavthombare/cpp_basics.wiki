@@ -1,5 +1,3 @@
-# Chapter 1: Printing stuff
-
 Well, I'd not bore you with the syntax of C++. Just run this code 
 
 
